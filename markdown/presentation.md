@@ -17,7 +17,7 @@ Desde hace tiempo estamos trabajando en estos cambios, primero de a poco y cada
 vez vamos más rápido. En algunas partes de Doppler más y en otras menos.
 
 Nos concentraremos en cambios de arquitectura, y en consejos prácticos de como
-encararlos. Esos cambios tienen un transfondo cultural que rozaremos, pero trataremos
+encararlos. Esos cambios tienen un trasfondo cultural que rozaremos, pero trataremos
 de dejar eso para otra exposición.
 
 --
@@ -47,7 +47,7 @@ Es la sección menos preparada, pero es posible que surja una buena conversació
 
 ???
 
-Finalmente, daremos algunas estratégias o tips para aplicar en el día a día, commit
+Finalmente, daremos algunas estrategias o tips para aplicar en el día a día, commit
 a commit, feature a feature y en cada sprint para lograrlo de forma eficiente.
 
 ---
@@ -67,7 +67,7 @@ Esa explicación también nos dará pistas de hacia donde vamos y como lo lograr
 ---
 name: por-que-accelerate
 layout: false
-## ¿Que es lo que funciona?
+## ¿Qué es lo que funciona?
 
  — Ver [Doppler IT 2018](https://andresmoschini.github.io/doppler-it-2018/#18)
 
@@ -75,7 +75,7 @@ layout: false
 
 ???
 
-No se si recuerdan la charla que habíamos tenído a principio de año acerca los
+No se si recuerdan la charla que habíamos tenido a principio de año acerca los
 cambios que estábamos haciendo en el equipo de tecnología.
 
 Muchos de esos cambios son culturales, algunos vamos a repasarlos en la última
@@ -148,7 +148,7 @@ comienzo y desacoplados.
 ---
 name: por-que-técnicas-exitosas
 layout: false
-## ¿Que hacen los que están en la pomada?
+## ¿Qué hacen los que están en la pomada?
 
 .comparative-table-with-arrow[
  head | → | head
@@ -161,7 +161,7 @@ layout: false
  Procedural | → | Event Driven
  Defect Free / Fragile | → | Fault Tolerant / Antifragile
  Server configuration documentation | → | Infrastructure as Code
- Teams by expertize area | → | Cross‐functional teams (Product, QA and Ops)
+ Teams by expertise area | → | Cross‐functional teams (Product, QA and Ops)
  Manual releases | → | Automated build, testing, dbmigration, and deployment
  Big features | → | Incremental development on the trunk w/CI
  Regression Test before release | → | Always production ready, or everything stops until it is
@@ -191,7 +191,7 @@ layout: false
 * Federated Architecture >> Monolithic Architecture
 * SMASH / poke, poke, poke, ...
 * Conway's Law
-* ¿Que hacen los que están en la pomada?
+* ¿Qué hacen los que están en la pomada?
 * _¿Otras?_
 
 ---
@@ -279,7 +279,7 @@ class: center, middle, inverse
 
 Cómo podemos avanzar para poder llevar adelante estos cambios necesarios.
 
-Daremos algunas estratégias o tips para aplicar en el día a día, commit a commit,
+Daremos algunas estrategias o tips para aplicar en el día a día, commit a commit,
 feature a feature y en cada sprint para lograrlo de forma eficiente.
 
 Algunas serán más abstractas y otras más concretas, solo daremos algunas sueltas.
@@ -347,7 +347,7 @@ descubrimos al final.
 
 --
 
-* ¿Quien va a poder encontrar un bug en ese PR?
+* ¿Quién va a poder encontrar un bug en ese PR?
 
 --
 
@@ -355,7 +355,7 @@ descubrimos al final.
 
 --
 
-* ¿Como sabemos que no hay huecos? _
+* ¿Cómo sabemos que no hay huecos?
 
 ---
 name: como-pasitos-1
@@ -374,7 +374,7 @@ Pero
 --
 
 * Si algo pasa y tenemos que dar prioridad a otra cosa, es muy probable que se
-pierda el esfuerzo. ¿Que hacemos con esa rueda?
+pierda el esfuerzo. ¿Qué hacemos con esa rueda?
 
 --
 
@@ -383,8 +383,8 @@ descubrimos al final.
 
 --
 
-* Se puede probar cada paso, pero no en contexto, ¿que ocurre si en el análisis
-o diseño olvidamos algo? _
+* Se puede probar cada paso, pero no en contexto, ¿qué ocurre si en el análisis
+o diseño olvidamos algo?
 
 ---
 name: como-pasitos-2
@@ -408,7 +408,7 @@ que el paso final sea el ideal.
 --
 
 * Si algo pasa y tenemos que dar prioridad a otra cosa, es muy probable que
-terminemos con esa camioneta fea. _
+terminemos con esa camioneta fea.
 
 ---
 name: como-pasitos-3
@@ -438,7 +438,7 @@ para hacer más fácil estructuras más complejas.
 
 --
 
-* ¿Tardamos más? _
+* ¿Tardamos más?
 
 ???
 
@@ -470,8 +470,8 @@ Seguro escucharon esa frase, yo trato de citar ese chiste cada tanto.
 
 ???
 
-Jeje. Pero ahora enserio, los nombres son importantes, pero no solo por el nombre, sino
-porque tienen que ver como como pensamos nuestro código. Ejemplo:
+Jeje. Pero ahora en serio, los nombres son importantes, pero no solo por el nombre, sino
+porque tienen que ver cómo pensamos nuestro código. Ejemplo:
 
 * `HasRepotationLimit` vs `ForceStoreMessage`
 * `REACT_APP_ROUTER = hash | browser` vs `REACT_APP_CDN_BUILD = true | false`
@@ -482,7 +482,7 @@ porque tienen que ver como como pensamos nuestro código. Ejemplo:
 
 ???
 
-¿Cuantos leyeron ese libro? Yo tampoco, pero leí varios artículos relacionados.
+¿Cuántos leyeron ese libro? Yo tampoco, pero leí varios artículos relacionados.
 
 Ejemplo del modelo de DB de SMS (YAGNI, nombres, estar en sintonía con el cliente,
 no solo tiene que funcionar)
@@ -511,7 +511,7 @@ hacemos tenga sentido en un modelo, si es así, podrá evolucionar bien.
 
 ???
 
-Tenemos que estudiar estos pricipios y aplicarlos siempre que podamos, o al
+Tenemos que estudiar estos principios y aplicarlos siempre que podamos, o al
 menos tenerlos en cuenta cuando decidamos romperlos. 
 
 Solo voy a enumerar los principios, no voy a dar un curso sobre ellos, tampoco
@@ -538,7 +538,7 @@ deberíamos modificar solo una clase.
 
 Las entidades abiertas para extensión, pero cerradas para modificación.
 
-Hay momentos en que vale la pena refactorizar e introducir breking changes, pero
+Hay momentos en que vale la pena refactorizar e introducir breaking changes, pero
 por defecto, tenemos que mantener compatibilidad hacia atrás, tanto en API's como
 en objetos.
 
@@ -613,7 +613,7 @@ operation(value);
 
 ???
 
-¿Cual código es mejor?
+¿Cuál código es mejor?
 
 Supongamos que ya no tiene sentido el segundo caso.
 
@@ -647,7 +647,7 @@ operation(value);
 
 ???
 
-Si queremos que el valor por defecto sea cero, debemos hacerlo explicitamente.
+Si queremos que el valor por defecto sea cero, debemos hacerlo explícitamente.
 
 --
 
@@ -740,7 +740,7 @@ class: center, middle, inverse
 
 * Muchas de las imágenes son _tomadas_ de la presentación [The Future of Software Engineering](https://gotocon.com/berlin-2016/presentations/show_talk.jsp?oid=7916) de Mary Poppendieck en GOTO Berlin 2016.
 
-* Diagrama de _Overall Research Program_ del libro [Accelerate](https://makingsense.slack.com/files/U04U7GL8D/FFK3H0280/accelerate_-_forsgren_phd.mobi) 2018 Forsgren PhD. by Nicole Forsgren, Jez Humble, and Gene Kim.
+* Diagrama de _Overall Research Program_ del libro *Accelerate* 2018 Forsgren PhD. by Nicole Forsgren, Jez Humble, and Gene Kim.
 
 * Melvin E. Conway, "How Do Committees Invent?" ([Ley de Conway](http://www.melconway.com/Home/Conways_Law.html))
 
